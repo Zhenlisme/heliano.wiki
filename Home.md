@@ -8,4 +8,4 @@ Helitron-like elements (HLE1 and HLE2) are DNA transposons. They have been found
 
 **Workflow of HELIANO:** \
 \
-g
+![GA](https://github.com/user-attachments/assets/f38b1b1f-65ba-4c97-9c60-b9a4c5e7e60d)
