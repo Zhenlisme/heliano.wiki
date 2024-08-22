@@ -1,5 +1,5 @@
+## Argument list:
 ```
-optional arguments:
   -h, --help            show this help message and exit
   -g GENOME, --genome GENOME
                         The genome file in fasta format.
@@ -31,4 +31,9 @@ optional arguments:
   -n PROCESS, --process PROCESS
                         Maximum of threads to be used.
   -v, --version         show program's version number and exit
+```
+## Quick run
+For quick run, you just need to feed HELIANO a genome assembly, and HELIANO will detect possible HLEs with default parameters. 
+```
+heliano -g genome.fa
 ```
